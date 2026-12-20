@@ -1,13 +1,11 @@
-<!-- ═══════════════════════════  HEADER  ═══════════════════════════ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:FCEE0A,50:FF003C,100:00F0FF&height=230&section=header&text=%C4%B0SA%20ERKAN&fontSize=72&fontColor=0D0221&fontAlignY=42&desc=%2F%2F%20NETRUNNER%20%E2%80%A2%20AI%20ENGINEER%20%E2%80%A2%20TR&descSize=18&descAlignY=66&descColor=0D0221&animation=fadeIn" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/jesusamaisa">
-    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2600&pause=700&color=FCEE0A&center=true&vCenter=true&width=640&lines=%3E+JACKING+IN...;%3E+NEURAL+LINK+ESTABLISHED+%E2%9C%94;%3E+AI+ENGINEER+FROM+TURKEY;%3E+BUILDING+DIAGNOSTICODE_;%3E+WAKE+UP%2C+CHOOM.+WE+GOT+CODE+TO+SHIP." alt="typing" />
-  </a>
-</p>
+<!-- ═════════════════════  NEURAL LINK // HERO CARD  ═════════════════════ -->
+<a href="https://github.com/jesusamaisa">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jesusamaisa/jesusamaisa/main/assets/card-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jesusamaisa/jesusamaisa/main/assets/card-light.svg">
+    <img alt="İsa Erkan: a pixel avatar that waves and winks, next to a neofetch-style profile" src="https://raw.githubusercontent.com/jesusamaisa/jesusamaisa/main/assets/card-dark.svg" width="100%">
+  </picture>
+</a>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=jesusamaisa&label=NETRUNNERS%20JACKED%20IN&color=FCEE0A&style=for-the-badge&labelColor=0D0221" />
@@ -15,27 +13,22 @@
   <img src="https://img.shields.io/badge/HEAT_LEVEL-%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91-FF003C?style=for-the-badge&labelColor=0D0221" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FCEE0A&height=3&section=header" width="100%"/>
+<p align="center">
+  <a href="https://github.com/jesusamaisa">
+    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=2600&pause=700&color=FCEE0A&center=true&vCenter=true&width=640&lines=%3E+JACKING+IN...;%3E+NEURAL+LINK+ESTABLISHED+%E2%9C%94;%3E+AI+ENGINEER+FROM+TURKEY;%3E+BUILDING+DIAGNOSTICODE_;%3E+WAKE+UP%2C+CHOOM.+WE+GOT+CODE+TO+SHIP." alt="typing" />
+  </a>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FCEE0A,50:FF003C,100:00F0FF&height=3&section=header" width="100%"/>
 
 ## `>_ SYS://WHOAMI`
 
-```yaml
-handle:        jesusamaisa
-real_name:     İsa Erkan
-class:         Netrunner // Artificial Intelligence Engineer
-origin:        Turkey 🇹🇷
-
-current_gig:   Diagnosticode
-uploading:     [ "R", "AI courses" ]
-need_backup:   [ "Image Processing", "Machine Learning" ]   # ping me, choom
-ask_me_about:  anything ;)
-```
-
-> ⚡ **`[ ACTIVE GIG ]`** — I’m currently working on **Diagnosticode**
-> 🧠 **`[ CHIP INSTALLING ]`** — learning **R** and **AI courses**
-> 🤝 **`[ CREW WANTED ]`** — looking for help with **image processing & machine learning**
-> 📝 **`[ DATA SHARD ]`** — I regularly write articles on [**Medium**](https://medium.com/@jesusbutisa/yapay-zeka-ve-teknoloji-temellerden-uygulamaya-d8f9ca536b9b)
-> 📄 **`[ DOSSIER ]`** — my experiences → [**linktr.ee/jesusbutisa**](https://linktr.ee/jesusbutisa)
+> ⚡ **`[ ACTIVE GIG ]`** — I’m currently working on **Diagnosticode** \
+> 🧠 **`[ CHIP INSTALLING ]`** — learning **R** and **AI courses** \
+> 🤝 **`[ CREW WANTED ]`** — looking for help with **image processing & machine learning** \
+> 📝 **`[ DATA SHARD ]`** — I regularly write articles on [**Medium**](https://medium.com/@jesusbutisa/yapay-zeka-ve-teknoloji-temellerden-uygulamaya-d8f9ca536b9b) \
+> 📄 **`[ DOSSIER ]`** — my experiences → [**linktr.ee/jesusbutisa**](https://linktr.ee/jesusbutisa) \
+> 💬 **`[ OPEN CHANNEL ]`** — ask me about anything ;)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=00F0FF&height=3&section=header" width="100%"/>
 
@@ -91,6 +84,7 @@ ask_me_about:  anything ;)
   <a href="https://medium.com/@jesusbutisa"><img src="https://img.shields.io/badge/Medium-0D0221?style=for-the-badge&logo=medium&logoColor=FCEE0A" /></a>
   <a href="https://www.youtube.com/c/jesusbutisa"><img src="https://img.shields.io/badge/YouTube-0D0221?style=for-the-badge&logo=youtube&logoColor=FF003C" /></a>
   <a href="https://instagram.com/jesusbutisa"><img src="https://img.shields.io/badge/Instagram-0D0221?style=for-the-badge&logo=instagram&logoColor=FF003C" /></a>
+  <a href="https://linktr.ee/jesusbutisa"><img src="https://img.shields.io/badge/Linktree-0D0221?style=for-the-badge&logo=linktree&logoColor=00F0FF" /></a>
   <a href="mailto:muhammedisaerkan@gmail.com"><img src="https://img.shields.io/badge/Gmail-0D0221?style=for-the-badge&logo=gmail&logoColor=FCEE0A" /></a>
 </p>
 
